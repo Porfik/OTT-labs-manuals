@@ -1,5 +1,5 @@
 # Материалы к лабораторным по ОТТ
-![GitHub repo size](https://img.shields.io/github/repo-size/Porfik/OTT-labs-manuals) ![GitHub Repo stars](https://flat.badgen.net/github/stars/Porfik/OTT-labs-manuals)
+![GitHub Repo stars](https://flat.badgen.net/github/stars/Porfik/OTT-labs-manuals)
 
 На данной странице расположено все, что понадобится для выполнения лабораторных по ОТТ (основы телекоммуникационных технологий). Всего нужно выполнить 4 лабораторные работы, для каждой есть отдельная методичка.
 
@@ -16,6 +16,7 @@
 
 ### Методички
 Список метод в порядке выполнения:
+
 1. [**Основы работы в симуляторе GNS3**](manuals/Lab_1.md)
 2. [**Настройка: VLAN и маршрутизации между ними; статических и динамических маршрутов**](manuals/Lab_2.md)
 3. [**Диагностика сети, настройка NAT и организация сетей в контейнерной инфраструктуре**](manuals/Lab_3.md)
